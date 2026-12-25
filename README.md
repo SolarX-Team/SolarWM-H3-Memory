@@ -20,6 +20,6 @@ Videos use H.264 web encoding at their original spatial resolution and frame rat
 
 ## Citation
 
-See [citation.bib](citation.bib) for the blog and SolarWM paper.
+See [citation.bib](citation.bib) for the SolarWM-Lite paper, the SolarWM paper and this blog.
 
 Page design adapted from [SolarWM H3 Realtime Interaction](https://solarx-team.github.io/SolarWM-H3-Realtime/).
